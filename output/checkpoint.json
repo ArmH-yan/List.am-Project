@@ -1,0 +1,12 @@
+{
+  "last_page": 253,
+  "total_records": 12932,
+  "failed_pages": [],
+  "timestamp": "2026-04-17T19:11:53.071591",
+  "stats": {
+    "pages_scraped": 208,
+    "listings_found": 19968,
+    "listings_scraped": 12932,
+    "success_rate": 0.648
+  }
+}
